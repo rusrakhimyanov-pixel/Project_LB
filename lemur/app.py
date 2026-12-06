@@ -51,7 +51,7 @@ with st.sidebar:
     creds = st.text_input(
         "Ключ авторизации", value=secret("GIGACHAT_CREDENTIALS"), type="password"
     )
-    model = st.text_input("Модель", value=secret("GIGACHAT_MODEL", "GigaChat-3-Ultra"))
+    model = st.text_input("Модель", value=secret("GIGACHAT_MODEL", "GigaChat-2-Max"))
     scope = st.selectbox(
         "Scope", ["GIGACHAT_API_PERS", "GIGACHAT_API_B2B", "GIGACHAT_API_CORP"]
     )
